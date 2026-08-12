@@ -1,13 +1,7 @@
 # Mecánica Cuántica II
 Notebooks para utilizar en la materia Mecánica Cuántica II de la carrera de Lic. En Física de FAMAF - UNC
 
-[Codigos para la Guia 1](https://github.com/fedepont/MecanicaCuanticaII/tree/main/guia1)
-
-[Codigos para la Guia 3](https://github.com/fedepont/MecanicaCuanticaII/tree/main/guia3)
-
-[Codigos para la Guia 4](https://github.com/fedepont/MecanicaCuanticaII/tree/main/guia4)
-
-[Codigos para la Guia 5](https://github.com/fedepont/MecanicaCuanticaII/tree/main/guia5)
+[Codigos para la Guia 1](https://github.com/fedepont/MCII2026/tree/main/guia1)
 
 ## Como correr las notebooks ##
 
